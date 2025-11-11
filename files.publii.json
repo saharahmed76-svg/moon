@@ -1,0 +1,227 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "3140dbe19df6c4d85da9bee6f67a0f10"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/mrw",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/mrw/index.html",
+        "type": "file",
+        "md5": "4980ad5f6a28b7a3019b2f918d0281c3"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "f8529c07dcf34700ee68120703f74d3b"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "bfefa87d6e35ba73415fc64138fe5704"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "29e622a5e14e7144b0032143c2bfa3f9"
+    },
+    {
+        "path": "learn-quran-recitation-online-a-modern-way-to-master-the-words-of-allah",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-quran-recitation-online-a-modern-way-to-master-the-words-of-allah/index.html",
+        "type": "file",
+        "md5": "42e4ddc695e5d6c1569b9b3c0ef8362a"
+    },
+    {
+        "path": "learn-quran-recitation-online-connecting-hearts-to-the-words-of-allah",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-quran-recitation-online-connecting-hearts-to-the-words-of-allah/index.html",
+        "type": "file",
+        "md5": "fde452c3c04acc614534d264fa024f30"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/lqran-lkrym-tlw.jpg",
+        "type": "file",
+        "md5": "408fdff330a778358c5d1878a28ead71"
+    },
+    {
+        "path": "media/website/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/responsive/lqran-lkrym-tlw-2xl.jpg",
+        "type": "file",
+        "md5": "27370fab1a51d3b74f5433a980ae6f3e"
+    },
+    {
+        "path": "/media/website/responsive/lqran-lkrym-tlw-lg.jpg",
+        "type": "file",
+        "md5": "27370fab1a51d3b74f5433a980ae6f3e"
+    },
+    {
+        "path": "/media/website/responsive/lqran-lkrym-tlw-md.jpg",
+        "type": "file",
+        "md5": "ec8676c37da28386170f0235b279dea4"
+    },
+    {
+        "path": "/media/website/responsive/lqran-lkrym-tlw-sm.jpg",
+        "type": "file",
+        "md5": "1db3d119a7f826b2e93ad635a806cffd"
+    },
+    {
+        "path": "/media/website/responsive/lqran-lkrym-tlw-xl.jpg",
+        "type": "file",
+        "md5": "27370fab1a51d3b74f5433a980ae6f3e"
+    },
+    {
+        "path": "/media/website/responsive/lqran-lkrym-tlw-xs.jpg",
+        "type": "file",
+        "md5": "0d406c7bf62aafeedce596a8199d505f"
+    },
+    {
+        "path": "online-quran-courses-a-modern-way-to-connect-with-the-words-of-allah",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-courses-a-modern-way-to-connect-with-the-words-of-allah/index.html",
+        "type": "file",
+        "md5": "0d9ca393c2ef48bb2eaab907b0cda3ef"
+    },
+    {
+        "path": "online-quran-courses-the-gateway-to-learning-the-quran-in-the-digital-age",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-courses-the-gateway-to-learning-the-quran-in-the-digital-age/index.html",
+        "type": "file",
+        "md5": "de018056698421b751b7b4e3b7ef3101"
+    },
+    {
+        "path": "online-quran-courses-the-modern-path-to-learning-the-book-of-allah",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-courses-the-modern-path-to-learning-the-book-of-allah/index.html",
+        "type": "file",
+        "md5": "49858e16e3005d10345588c32a578983"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "195b6137f224bc2e23384f03a50376a8"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "51722abe43f6f1a7c2235ca143e1e13d"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "b37b86f084517a513d568da4eaaa39dd"
+    }
+]

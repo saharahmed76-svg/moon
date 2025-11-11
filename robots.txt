@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://playful-griffin-ef4048.netlify.app/sitemap.xml
